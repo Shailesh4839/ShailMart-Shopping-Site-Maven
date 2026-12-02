@@ -1,0 +1,14 @@
+admin login:-->
+
+Username: shailesh4839@gmail.com
+
+Password: 12344353
+
+Customer login:-->
+
+Username: shailesh4839@gmail.com
+
+Password: 1234
+
+
+Shift + Alt + F Prettier karne ke liye code sunder
