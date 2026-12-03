@@ -22,7 +22,7 @@ import java.io.BufferedReader;
 public class ChatbotServlet extends HttpServlet 
 {
 
-    private static final String API_KEY = "AIzaSyAEqpvjNR85qYJ9Ri0037uB2JYt_GjTScM";
+    private static final String API_KEY = "YOUR_GOOGLE_API_KEY";
     private static final String API_URL = "https://generativelanguage.googleapis.com/v1/models/gemini-pro:generateContent?key=" + API_KEY;
 		
     @Override
